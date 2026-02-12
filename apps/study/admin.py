@@ -5,12 +5,6 @@ from django.contrib import admin
 from .models import StudyEvent, StudyTimer, StudyContent
 
 
-@admin.register(StudyEvent)
-class StudyEventAdmin(admin.ModelAdmin):
-    list_display = ('title', 'user', 'start_at', 'end_at', 'created_at')
-    list_filter = ('created_at', 'start_at')
-    search_fields = ('title', 'user__username', 'goal')
-    date_hierarchy = 'start_at'
 
 @admin.register(StudyTimer)
 class StudyTimerAdmin(admin.ModelAdmin):
