@@ -421,6 +421,7 @@ class EmailView(APIView):
             code = EmailVerificationService.send_verification_code(
                 email=serializer.validated_data['email']
             )
+            payload = {'message': '인증 코드가 발송되었습니다.'}
             if code is not None:
                 payload['code'] = code  # DEBUG 시에만
             return Response(payload, status=status.HTTP_200_OK)

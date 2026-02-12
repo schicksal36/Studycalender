@@ -11,7 +11,6 @@ class StudyEventAdmin(admin.ModelAdmin):
     list_filter = ('created_at', 'start_at')
     search_fields = ('title', 'user__username', 'goal')
     date_hierarchy = 'start_at'
-ㅈㅌ
 
 @admin.register(StudyTimer)
 class StudyTimerAdmin(admin.ModelAdmin):
